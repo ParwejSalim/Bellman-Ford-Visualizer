@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bellman Ford Visualizer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Bellman Ford Visualizer</h1>
+
+    <div class="controls">
+      <button id="runBtn">Run Algorithm</button>
+    </div>
+
+    <div class="input-section">
+      <input id="u" placeholder="from node" />
+      <input id="v" placeholder="to node" />
+      <input id="w" placeholder="weight" />
+      <button id="addEdgeBtn">Add Edge</button>
+    </div>
+
+    <div id="graphContainer">
+      <canvas id="graphCanvas"></canvas>
+    </div>
+
+    <h3>Edges</h3>
+    <div id="edgeList"></div>
+
+    <h3>Distances</h3>
+    <div id="distances"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

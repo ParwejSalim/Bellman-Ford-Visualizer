@@ -1,0 +1,33 @@
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+canvas {
+  border: 2px solid #334155;
+  background: #020617;
+  border-radius: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input {
+  padding: 6px;
+  margin: 5px;
+}
+
+#runBtn:hover {
+  background-color: rgb(5, 250, 5);
+}
+
+#addEdgeBtn:hover {
+  background-color: rgb(241, 241, 69);
+}
